@@ -1,35 +1,35 @@
-<h1 align="center">Hi, I'm Jawad Mahdi 👋</h1>
+<h1 align="center">Jawad Mahdi</h1>
 
 <p align="center">
   <strong>Offensive Security Researcher · Penetration Tester · Red Teamer</strong>
 </p>
 
 <p align="center">
-  National team CTF champion · Selected public acknowledgements through authorized security programs
+  4× national CTF champion · Bug bounty researcher 2020–2024 · Based in Bangladesh
 </p>
 
 <p align="center">
   <a href="https://jawadmahdi.com/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/jawad47/">LinkedIn</a> ·
   <a href="https://jawadmahdi.com/#contact">Message</a> ·
-  <a href="https://medium.com/@jawadmahdi/">Medium</a> ·
-  <a href="https://jawadmahdi.com/assets/resume/JawadMahdi_Resume2026.pdf">Résumé</a>
+  <a href="https://medium.com/@jawadmahdi/">Medium</a>
 </p>
 
 ---
 
-## About Me
+## About
 
-I'm an offensive security researcher and penetration tester with 3+ years of industry experience across web applications, APIs, mobile applications, networks, Active Directory, vulnerability assessment, and red-team operations.
+I'm an offensive security researcher and penetration tester with 3+ years of industry experience. I test web applications, APIs, mobile apps, networks, and Active Directory, and I build much of my own tooling.
 
-My work combines offensive-security testing, research, automation, and engineering. I turn validated weaknesses into reproducible evidence, proportionate risk context, and remediation guidance that security leaders and engineering teams can act on.
+I competed in CTFs from 2018 to 2023 and won four national team championships. From 2020 to 2024 I worked bug bounty programs through Synack Red Team, HackerOne, and Bugcrowd, with public acknowledgements from organizations including the U.S. Department of Defense, Apple, the University of Cambridge, The Coca-Cola Company, and Dell. Since 2024 I've held part-time research and Microsoft 365 administration roles alongside my degree.
 
--  **3+ years** in industry
--  National team CTF champion with documented international and solo national results
--  Selected public acknowledgements from authorized vulnerability research
--  **9 professional credentials**
--  **BSc (Hons) Computer Science · Cyber Security** — First Class (dual award) · CGPA 3.69
--  Based in **Bangladesh**
+I graduated in 2026 with first-class honours in Computer Science (Cyber Security) from Taylor's University.
+
+- 3+ years in industry
+- 4× national CTF champion · 94th of 4,740 teams at Cyber Apocalypse 2021
+- 9 professional certifications, including CRTP, eWPTX, and eCPPT
+- BSc (Hons) Computer Science, Cyber Security · First Class · CGPA 3.69
+- Based in Bangladesh
 
 ## Experience
 
