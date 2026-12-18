@@ -27,7 +27,7 @@ I graduated in 2026 with first-class honours in Computer Science (Cyber Security
 
 - 3+ years in industry
 - 4× national CTF champion · 94th of 4,740 teams at Cyber Apocalypse 2021
-- 9 professional certifications, including CRTP, eWPTX, and eCPPT
+- 6 professional certifications, including CRTP, eWPTX, and eCPPT
 - BSc (Hons) Computer Science, Cyber Security · First Class · CGPA 3.69
 - Based in Bangladesh
 
@@ -111,9 +111,6 @@ Reusable command-line tools that reduce repetitive security-research work and ma
 - [**Certified Professional Penetration Tester**](https://certs.ine.com/f29a0d90-e623-4786-90f4-a1ea03f451de) · eCPPT · INE Security
 - [**Certified AppSec Pentester**](https://jawadmahdi.com/assets/images/certificates/cert-capen.jpg) · CAPen · The SecOps Group
 - [**Certified API Security Analyst**](https://www.credly.com/badges/f579629d-b736-493b-a3b9-e84fbf28e55b/linked_in_profile) · CASA · APIsec University
-- [**Certified Cybersecurity Educator Professional**](https://courses.redteamleaders.com/exam-completion/a18083a00dcdb052) · CCEP · Red Team Leaders
-- [**Basic Python for Analytics Professional**](https://jawadmahdi.com/assets/images/certificates/cert-basic-python.png) · CADS · 2025
-- [**Java Foundations**](https://jawadmahdi.com/assets/images/certificates/cert-java-foundations.png) · Oracle Academy · 2023
 
 ## Achievements
 
