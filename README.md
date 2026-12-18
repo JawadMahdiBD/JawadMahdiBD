@@ -20,11 +20,11 @@
 
 ## About Me
 
-I'm an offensive security researcher and penetration tester with 3+ years of hands-on experience across web applications, APIs, mobile applications, networks, Active Directory, vulnerability assessment, and red-team operations.
+I'm an offensive security researcher and penetration tester with 3+ years of industry experience across web applications, APIs, mobile applications, networks, Active Directory, vulnerability assessment, and red-team operations.
 
 My work combines offensive-security testing, research, automation, and engineering. I turn validated weaknesses into reproducible evidence, proportionate risk context, and remediation guidance that security leaders and engineering teams can act on.
 
--  **3+ years** in offensive security
+-  **3+ years** in industry
 -  National team CTF champion with documented international and solo national results
 -  Selected public acknowledgements from authorized vulnerability research
 -  **11 professional credentials**
